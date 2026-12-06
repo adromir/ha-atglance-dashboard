@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "הגדר את לוח המחוונים של AtGlance",
+        "description": "הגדר את לוח המחוונים של AtGlance ובאופן אופציונלי העבר את תצורת לוח המחוונים הקיימת שלך.",
+        "data": {
+          "sidebar_title": "כותרת סרגל הצד",
+          "sidebar_icon": "סמל סרגל צד",
+          "require_admin": "גישת מנהל בלבד",
+          "migrate_lovelace": "העבר את תצורת לוח המחוונים הקיימת"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "AtGlance כבר מוגדר."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "אפשרויות לוח המחוונים של AtGlance",
+        "description": "התאם את הנראות והמראה של סרגל הצד עבור AtGlance Dashboard.",
+        "data": {
+          "sidebar_title": "כותרת סרגל הצד",
+          "sidebar_icon": "סמל סרגל צד",
+          "require_admin": "גישת מנהל בלבד"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "დააყენეთ AtGlance Dashboard",
+        "description": "დააკონფიგურირეთ AtGlance Dashboard და სურვილისამებრ გადაიტანეთ თქვენი არსებული დაფის კონფიგურაცია.",
+        "data": {
+          "sidebar_title": "გვერდითი ზოლის სათაური",
+          "sidebar_icon": "გვერდითი ზოლის ხატულა",
+          "require_admin": "მხოლოდ ადმინისტრატორის წვდომა",
+          "migrate_lovelace": "არსებული დაფის კონფიგურაციის მიგრაცია"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "AtGlance უკვე კონფიგურირებულია."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "AtGlance Dashboard პარამეტრები",
+        "description": "დაარეგულირეთ გვერდითი ზოლის ხილვადობა და გარეგნობა AtGlance Dashboard-ისთვის.",
+        "data": {
+          "sidebar_title": "გვერდითი ზოლის სათაური",
+          "sidebar_icon": "გვერდითი ზოლის ხატულა",
+          "require_admin": "მხოლოდ ადმინისტრატორის წვდომა"
+        }
+      }
+    }
+  }
+}

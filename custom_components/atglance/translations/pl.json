@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Skonfiguruj pulpit nawigacyjny AtGlance",
+        "description": "Skonfiguruj pulpit nawigacyjny AtGlance i opcjonalnie migruj istniejącą konfigurację pulpitu nawigacyjnego.",
+        "data": {
+          "sidebar_title": "Tytuł paska bocznego",
+          "sidebar_icon": "Ikona paska bocznego",
+          "require_admin": "Tylko dostęp administracyjny",
+          "migrate_lovelace": "Przeprowadź migrację istniejącej konfiguracji pulpitu nawigacyjnego"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "AtGlance jest już skonfigurowany."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opcje panelu kontrolnego AtGlance",
+        "description": "Dostosuj widoczność i wygląd paska bocznego dla pulpitu nawigacyjnego AtGlance.",
+        "data": {
+          "sidebar_title": "Tytuł paska bocznego",
+          "sidebar_icon": "Ikona paska bocznego",
+          "require_admin": "Tylko dostęp administracyjny"
+        }
+      }
+    }
+  }
+}

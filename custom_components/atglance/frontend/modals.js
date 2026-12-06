@@ -108,7 +108,7 @@ export const modalMethods = {
             const isTarget = targetEntityId === p.id;
 
             return `
-              <div class="control-row" style="flex-direction:column;align-items:stretch;gap:12px;padding:16px;${isTarget ? 'border:1.5px solid var(--accent);' : ''}">
+              <div class="control-row" data-person-card="${p.id}" style="flex-direction:column;align-items:stretch;gap:12px;padding:16px;${isTarget ? 'border:1.5px solid var(--accent);' : ''}">
                 <div style="display:flex;align-items:center;gap:12px;">
                   ${pic ? `
                     <img src="${pic}" style="width:54px;height:54px;border-radius:50%;object-fit:cover;border:2px solid ${isHome ? '#10b981' : 'rgba(255,255,255,0.4)'};box-shadow:0 3px 10px rgba(0,0,0,0.15);" alt="${p.name}" />
@@ -121,7 +121,7 @@ export const modalMethods = {
                     <div style="font-size:17px;font-weight:700;">${p.name}</div>
                     <div style="display:flex;align-items:center;gap:6px;margin-top:2px;font-size:13px;color:var(--text-secondary);">
                       <span class="chip-dot ${isHome ? 'dot-green' : 'dot-gray'}"></span>
-                      <strong style="color:${isHome ? '#10b981' : 'var(--text-secondary)'};">${statusLabel}</strong>
+                      <strong class="person-status-label" style="color:${isHome ? '#10b981' : 'var(--text-secondary)'};">${statusLabel}</strong>
                     </div>
                   </div>
                 </div>
@@ -158,6 +158,28 @@ export const modalMethods = {
         const eid = btn.getAttribute('data-entity');
         if (eid) this._fireMoreInfo(eid);
       };
+    });
+  },
+
+  _updatePersonModalValues() {
+    const body = this.shadowRoot.getElementById('modalBody');
+    if (!body || !this._hass) return;
+    body.querySelectorAll('[data-person-card]').forEach(card => {
+      const pId = card.getAttribute('data-person-card');
+      const stateObj = this._hass.states[pId];
+      if (!stateObj) return;
+      const isHome = stateObj.state === 'home';
+      const statusLabel = isHome ? this._t('home') : (stateObj.state === 'not_home' ? this._t('away') : stateObj.state);
+      const dot = card.querySelector('.chip-dot');
+      if (dot) {
+        dot.classList.toggle('dot-green', isHome);
+        dot.classList.toggle('dot-gray', !isHome);
+      }
+      const lbl = card.querySelector('.person-status-label');
+      if (lbl) {
+        if (lbl.textContent !== statusLabel) lbl.textContent = statusLabel;
+        lbl.style.color = isHome ? '#10b981' : 'var(--text-secondary)';
+      }
     });
   },
 
@@ -2084,13 +2106,14 @@ export const modalMethods = {
       title.innerHTML = `${this._icon('mdi:tune-vertical', { size: 22, style: 'color:var(--accent);margin-right:8px;' })} ${this._t('devices_helpers_title') || 'Schalterzentrale'}${this._getModalAreaSuffix()}`;
 
       const rooms = this._config.rooms || [];
-      const selectedRoomId = this._activeModalContext?.id || this._selectedDevicesRoomId || '_all';
+      const hasRoomContext = Boolean(this._activeModalContext && this._activeModalContext.id);
+      const selectedRoomId = hasRoomContext ? this._activeModalContext.id : (this._selectedDevicesRoomId || '_all');
       this._selectedDevicesRoomId = selectedRoomId;
 
       const searchQ = (this._devicesSearchQuery || '').toLowerCase().trim();
 
-      // Room filter pills
-      const filterPillsHtml = `
+      // Room filter pills (only shown when opened globally without a specific room context)
+      const filterPillsHtml = hasRoomContext ? '' : `
         <div class="room-filter-pills">
           <button class="room-filter-pill ${selectedRoomId === '_all' ? 'active' : ''}" data-room-id="_all">
             <ha-icon icon="mdi:home-variant-outline" style="--mdc-icon-size:14px;"></ha-icon>
@@ -3142,6 +3165,29 @@ export const modalMethods = {
   _syncDevicesModalStates() {
     const body = this.shadowRoot.getElementById('modalBody');
     if (!body || !this._hass) return;
+
+    body.querySelectorAll('.toggle-pill[data-light], .toggle-pill[data-switch], .toggle-pill[data-lock]').forEach(btn => {
+      const eId = btn.getAttribute('data-light') || btn.getAttribute('data-switch') || btn.getAttribute('data-lock');
+      const s = this._hass.states[eId];
+      if (!s) return;
+      const isLight = btn.hasAttribute('data-light');
+      const isLock = btn.hasAttribute('data-lock');
+      const isOn = isLock ? (s.state === 'unlocked') : (s.state === 'on');
+      btn.classList.toggle('active', isOn);
+      if (isLight) {
+        const bri = s.attributes?.brightness ? Math.round((s.attributes.brightness / 255) * 100) : 100;
+        btn.textContent = isOn ? this._t('on') : this._t('off');
+        const row = btn.closest('.control-row');
+        if (row) {
+          const iconEl = row.querySelector('.icon-light');
+          if (iconEl) iconEl.classList.toggle('active', isOn);
+          const sub = row.querySelector('div[style*="font-size:11px"]');
+          if (sub) sub.textContent = isOn ? `${this._t('on')} (${bri}%)` : this._t('off');
+        }
+      } else if (!isLock) {
+        btn.textContent = isOn ? this._t('on') : this._t('off');
+      }
+    });
 
     body.querySelectorAll('.vg-switch[data-vg-switch]').forEach(sw => {
       const eId = sw.getAttribute('data-vg-switch');

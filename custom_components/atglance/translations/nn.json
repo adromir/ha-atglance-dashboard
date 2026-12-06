@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Sett opp AtGlance Dashboard",
+        "description": "Konfigurer AtGlance Dashboard og migrér eventuelt den eksisterende dashboardkonfigurasjonen.",
+        "data": {
+          "sidebar_title": "Sidefelttittel",
+          "sidebar_icon": "Sidefeltikon",
+          "require_admin": "Kun administratortilgang",
+          "migrate_lovelace": "Migrer eksisterende dashbordkonfigurasjon"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "AtGlance er allerede konfigurert."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "AtGlance Dashboard-alternativer",
+        "description": "Juster sidepanelets synlighet og utseende for AtGlance Dashboard.",
+        "data": {
+          "sidebar_title": "Sidefelttittel",
+          "sidebar_icon": "Sidefeltikon",
+          "require_admin": "Kun administratortilgang"
+        }
+      }
+    }
+  }
+}

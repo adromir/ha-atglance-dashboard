@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Ota AtGlance Dashboard käyttöön",
+        "description": "Määritä AtGlance Dashboard ja siirrä valinnaisesti olemassa olevat kojelautakokoonpanosi.",
+        "data": {
+          "sidebar_title": "Sivupalkin otsikko",
+          "sidebar_icon": "Sivupalkin kuvake",
+          "require_admin": "Vain järjestelmänvalvojan käyttöoikeudet",
+          "migrate_lovelace": "Siirrä olemassa olevat kojelautakokoonpanot"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "AtGlance on jo määritetty."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "AtGlance Dashboardin asetukset",
+        "description": "Säädä AtGlance Dashboardin sivupalkin näkyvyyttä ja ulkoasua.",
+        "data": {
+          "sidebar_title": "Sivupalkin otsikko",
+          "sidebar_icon": "Sivupalkin kuvake",
+          "require_admin": "Vain järjestelmänvalvojan käyttöoikeudet"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Nastavite nadzorno ploščo AtGlance",
+        "description": "Konfigurirajte nadzorno ploščo AtGlance in po želji preselite obstoječo konfiguracijo nadzorne plošče.",
+        "data": {
+          "sidebar_title": "Naslov stranske vrstice",
+          "sidebar_icon": "Ikona stranske vrstice",
+          "require_admin": "Samo skrbniški dostop",
+          "migrate_lovelace": "Preseli obstoječo konfiguracijo nadzorne plošče"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "AtGlance je že konfiguriran."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Možnosti nadzorne plošče AtGlance",
+        "description": "Prilagodite vidnost in videz stranske vrstice za nadzorno ploščo AtGlance.",
+        "data": {
+          "sidebar_title": "Naslov stranske vrstice",
+          "sidebar_icon": "Ikona stranske vrstice",
+          "require_admin": "Samo skrbniški dostop"
+        }
+      }
+    }
+  }
+}

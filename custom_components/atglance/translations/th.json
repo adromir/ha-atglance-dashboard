@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "ตั้งค่าแดชบอร์ด AtGlance",
+        "description": "กำหนดค่าแดชบอร์ด AtGlance และสามารถเลือกย้ายการกำหนดค่าแดชบอร์ดที่มีอยู่ของคุณได้",
+        "data": {
+          "sidebar_title": "ชื่อแถบด้านข้าง",
+          "sidebar_icon": "ไอคอนแถบด้านข้าง",
+          "require_admin": "การเข้าถึงของผู้ดูแลระบบเท่านั้น",
+          "migrate_lovelace": "ย้ายการกำหนดค่าแดชบอร์ดที่มีอยู่"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "AtGlance ได้รับการกำหนดค่าแล้ว"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "ตัวเลือกแดชบอร์ด AtGlance",
+        "description": "ปรับการมองเห็นและรูปลักษณ์ของแถบด้านข้างสำหรับแดชบอร์ด AtGlance",
+        "data": {
+          "sidebar_title": "ชื่อแถบด้านข้าง",
+          "sidebar_icon": "ไอคอนแถบด้านข้าง",
+          "require_admin": "การเข้าถึงของผู้ดูแลระบบเท่านั้น"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Az AtGlance Dashboard beállítása",
+        "description": "Konfigurálja az AtGlance irányítópultot, és opcionálisan migrálja a meglévő irányítópult-konfigurációt.",
+        "data": {
+          "sidebar_title": "Oldalsáv címe",
+          "sidebar_icon": "Oldalsáv ikon",
+          "require_admin": "Csak rendszergazdai hozzáférés",
+          "migrate_lovelace": "A meglévő irányítópult-konfiguráció áttelepítése"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Az AtGlance már konfigurálva van."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Az AtGlance irányítópult beállításai",
+        "description": "Állítsa be az oldalsáv láthatóságát és megjelenését az AtGlance Dashboard számára.",
+        "data": {
+          "sidebar_title": "Oldalsáv címe",
+          "sidebar_icon": "Oldalsáv ikon",
+          "require_admin": "Csak rendszergazdai hozzáférés"
+        }
+      }
+    }
+  }
+}

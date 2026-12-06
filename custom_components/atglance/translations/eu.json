@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Konfiguratu AtGlance Dashboard",
+        "description": "Konfiguratu AtGlance Arbela eta, aukeran, migratu lehendik dagoen panelaren konfigurazioa.",
+        "data": {
+          "sidebar_title": "Alboko barraren izenburua",
+          "sidebar_icon": "Alboko barraren ikonoa",
+          "require_admin": "Administratzailearen sarbidea soilik",
+          "migrate_lovelace": "Migratu lehendik dagoen panelaren konfigurazioa"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "AtGlance dagoeneko konfiguratuta dago."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "AtGlance Arbelaren aukerak",
+        "description": "Doitu alboko barraren ikusgarritasuna eta itxura AtGlance Dashboarderako.",
+        "data": {
+          "sidebar_title": "Alboko barraren izenburua",
+          "sidebar_icon": "Alboko barraren ikonoa",
+          "require_admin": "Administratzailearen sarbidea soilik"
+        }
+      }
+    }
+  }
+}

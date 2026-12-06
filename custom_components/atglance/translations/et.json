@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Seadistage AtGlance'i armatuurlaud",
+        "description": "Konfigureerige AtGlance'i armatuurlaud ja soovi korral viige üle oma olemasolev armatuurlaua konfiguratsioon.",
+        "data": {
+          "sidebar_title": "Külgriba pealkiri",
+          "sidebar_icon": "Külgriba ikoon",
+          "require_admin": "Ainult administraatori juurdepääs",
+          "migrate_lovelace": "Olemasoleva armatuurlaua konfiguratsiooni migreerimine"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "AtGlance on juba konfigureeritud."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "AtGlance'i armatuurlaua valikud",
+        "description": "Reguleerige AtGlance'i armatuurlaua külgriba nähtavust ja välimust.",
+        "data": {
+          "sidebar_title": "Külgriba pealkiri",
+          "sidebar_icon": "Külgriba ikoon",
+          "require_admin": "Ainult administraatori juurdepääs"
+        }
+      }
+    }
+  }
+}

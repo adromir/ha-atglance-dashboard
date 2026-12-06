@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Konfigurera AtGlance Dashboard",
+        "description": "Konfigurera AtGlance Dashboard och migrera eventuellt din befintliga instrumentpanelskonfiguration.",
+        "data": {
+          "sidebar_title": "Sidofältstitel",
+          "sidebar_icon": "Sidofältsikon",
+          "require_admin": "Endast administratörsåtkomst",
+          "migrate_lovelace": "Migrera befintlig instrumentpanelskonfiguration"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "AtGlance är redan konfigurerad."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Alternativ för AtGlance Dashboard",
+        "description": "Justera sidofältets synlighet och utseende för AtGlance Dashboard.",
+        "data": {
+          "sidebar_title": "Sidofältstitel",
+          "sidebar_icon": "Sidofältsikon",
+          "require_admin": "Endast administratörsåtkomst"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Configurer le tableau de bord AtGlance",
+        "description": "Configurez le tableau de bord AtGlance et éventuellement migrez la configuration de votre tableau de bord existant.",
+        "data": {
+          "sidebar_title": "Titre de la barre latérale",
+          "sidebar_icon": "Icône de la barre latérale",
+          "require_admin": "Accès administrateur uniquement",
+          "migrate_lovelace": "Migrer la configuration du tableau de bord existante"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "AtGlance est déjà configuré."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Options du tableau de bord AtGlance",
+        "description": "Ajustez la visibilité et l’apparence de la barre latérale pour le tableau de bord AtGlance.",
+        "data": {
+          "sidebar_title": "Titre de la barre latérale",
+          "sidebar_icon": "Icône de la barre latérale",
+          "require_admin": "Accès administrateur uniquement"
+        }
+      }
+    }
+  }
+}

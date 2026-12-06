@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Կարգավորեք AtGlance Dashboard-ը",
+        "description": "Կարգավորեք AtGlance Dashboard-ը և ընտրովի տեղափոխեք ձեր առկա վահանակի կազմաձևերը:",
+        "data": {
+          "sidebar_title": "Կողային տողի վերնագիր",
+          "sidebar_icon": "Կողային տողի պատկերակ",
+          "require_admin": "Միայն ադմինիստրատորի մուտքը",
+          "migrate_lovelace": "Տեղափոխել առկա վահանակի կազմաձևերը"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "AtGlance-ն արդեն կազմաձևված է:"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "AtGlance վահանակի ընտրանքներ",
+        "description": "Կարգավորեք կողագոտու տեսանելիությունը և տեսքը AtGlance Dashboard-ի համար:",
+        "data": {
+          "sidebar_title": "Կողային տողի վերնագիր",
+          "sidebar_icon": "Կողային տողի պատկերակ",
+          "require_admin": "Միայն ադմինիստրատորի մուտքը"
+        }
+      }
+    }
+  }
+}

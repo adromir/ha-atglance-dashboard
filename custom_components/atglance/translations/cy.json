@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Sefydlu Dangosfwrdd AtGlance",
+        "description": "Ffurfweddwch y Dangosfwrdd AtGlance a mudo'ch ffurfweddiad dangosfwrdd presennol yn ddewisol.",
+        "data": {
+          "sidebar_title": "Teitl y Bar Ochr",
+          "sidebar_icon": "Eicon Bar Ochr",
+          "require_admin": "Mynediad Gweinyddol yn Unig",
+          "migrate_lovelace": "Mudo ffurfweddiad dangosfwrdd presennol"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Mae AtGlance eisoes wedi'i ffurfweddu."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opsiynau Dangosfwrdd AtGlance",
+        "description": "Addaswch welededd ac ymddangosiad y bar ochr ar gyfer Dangosfwrdd AtGlance.",
+        "data": {
+          "sidebar_title": "Teitl y Bar Ochr",
+          "sidebar_icon": "Eicon Bar Ochr",
+          "require_admin": "Mynediad Gweinyddol yn Unig"
+        }
+      }
+    }
+  }
+}

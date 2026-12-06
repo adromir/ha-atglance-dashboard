@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Thiết lập Bảng thông tin AtGlance",
+        "description": "Định cấu hình Bảng thông tin AtGlance và tùy ý di chuyển cấu hình bảng thông tin hiện có của bạn.",
+        "data": {
+          "sidebar_title": "Tiêu đề thanh bên",
+          "sidebar_icon": "Biểu tượng thanh bên",
+          "require_admin": "Chỉ có quyền truy cập của quản trị viên",
+          "migrate_lovelace": "Di chuyển cấu hình bảng thông tin hiện có"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "AtGlance đã được định cấu hình."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Tùy chọn bảng điều khiển AtGlance",
+        "description": "Điều chỉnh mức độ hiển thị và giao diện của thanh bên cho Bảng điều khiển AtGlance.",
+        "data": {
+          "sidebar_title": "Tiêu đề thanh bên",
+          "sidebar_icon": "Biểu tượng thanh bên",
+          "require_admin": "Chỉ có quyền truy cập của quản trị viên"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Iestatiet AtGlance informācijas paneli",
+        "description": "Konfigurējiet AtGlance informācijas paneli un pēc izvēles migrējiet esošo informācijas paneļa konfigurāciju.",
+        "data": {
+          "sidebar_title": "Sānjoslas virsraksts",
+          "sidebar_icon": "Sānjoslas ikona",
+          "require_admin": "Tikai administratora piekļuve",
+          "migrate_lovelace": "Migrēt esošo informācijas paneļa konfigurāciju"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "AtGlance jau ir konfigurēts."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "AtGlance informācijas paneļa opcijas",
+        "description": "Pielāgojiet sānjoslas redzamību un izskatu AtGlance informācijas panelim.",
+        "data": {
+          "sidebar_title": "Sānjoslas virsraksts",
+          "sidebar_icon": "Sānjoslas ikona",
+          "require_admin": "Tikai administratora piekļuve"
+        }
+      }
+    }
+  }
+}

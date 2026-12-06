@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Settu upp AtGlance mælaborð",
+        "description": "Stilltu AtGlance mælaborðið og fluttu mögulega núverandi stjórnborðsstillingar þínar.",
+        "data": {
+          "sidebar_title": "Titill hliðarstikunnar",
+          "sidebar_icon": "Tákn hliðarstikunnar",
+          "require_admin": "Aðeins stjórnandi aðgangur",
+          "migrate_lovelace": "Flyttu núverandi stjórnborðsstillingar"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "AtGlance er þegar stillt."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "AtGlance mælaborðsvalkostir",
+        "description": "Stilltu sýnileika og útlit hliðarstikunnar fyrir AtGlance mælaborðið.",
+        "data": {
+          "sidebar_title": "Titill hliðarstikunnar",
+          "sidebar_icon": "Tákn hliðarstikunnar",
+          "require_admin": "Aðeins stjórnandi aðgangur"
+        }
+      }
+    }
+  }
+}

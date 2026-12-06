@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Konfigurer AtGlance Dashboard",
+        "description": "Konfigurer AtGlance Dashboard og migrér eventuelt din eksisterende dashboard-konfiguration.",
+        "data": {
+          "sidebar_title": "Sidebjælketitel",
+          "sidebar_icon": "Sidebar-ikon",
+          "require_admin": "Kun administratoradgang",
+          "migrate_lovelace": "Migrer eksisterende dashboard-konfiguration"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "AtGlance er allerede konfigureret."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "AtGlance Dashboard muligheder",
+        "description": "Juster sidebjælkens synlighed og udseende for AtGlance Dashboard.",
+        "data": {
+          "sidebar_title": "Sidebjælketitel",
+          "sidebar_icon": "Sidebar-ikon",
+          "require_admin": "Kun administratoradgang"
+        }
+      }
+    }
+  }
+}

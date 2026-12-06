@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Ρύθμιση του AtGlance Dashboard",
+        "description": "Διαμορφώστε τον πίνακα ελέγχου AtGlance και προαιρετικά μετεγκαταστήστε την υπάρχουσα διαμόρφωση του πίνακα εργαλείων.",
+        "data": {
+          "sidebar_title": "Τίτλος Sidebar",
+          "sidebar_icon": "Εικονίδιο πλαϊνής γραμμής",
+          "require_admin": "Μόνο πρόσβαση διαχειριστή",
+          "migrate_lovelace": "Μετεγκατάσταση υπάρχουσας διαμόρφωσης πίνακα εργαλείων"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Το AtGlance έχει ήδη ρυθμιστεί."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Επιλογές πίνακα ελέγχου AtGlance",
+        "description": "Προσαρμόστε την ορατότητα και την εμφάνιση της πλευρικής γραμμής για το AtGlance Dashboard.",
+        "data": {
+          "sidebar_title": "Τίτλος Sidebar",
+          "sidebar_icon": "Εικονίδιο πλαϊνής γραμμής",
+          "require_admin": "Μόνο πρόσβαση διαχειριστή"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "AtGlance डैशबोर्ड सेट करें",
+        "description": "AtGlance डैशबोर्ड को कॉन्फ़िगर करें और वैकल्पिक रूप से अपने मौजूदा डैशबोर्ड कॉन्फ़िगरेशन को माइग्रेट करें।",
+        "data": {
+          "sidebar_title": "साइडबार शीर्षक",
+          "sidebar_icon": "साइडबार चिह्न",
+          "require_admin": "केवल व्यवस्थापक पहुँच",
+          "migrate_lovelace": "मौजूदा डैशबोर्ड कॉन्फ़िगरेशन को माइग्रेट करें"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "AtGlance पहले से ही कॉन्फ़िगर किया गया है."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "AtGlance डैशबोर्ड विकल्प",
+        "description": "AtGlance डैशबोर्ड के लिए साइडबार दृश्यता और उपस्थिति समायोजित करें।",
+        "data": {
+          "sidebar_title": "साइडबार शीर्षक",
+          "sidebar_icon": "साइडबार चिह्न",
+          "require_admin": "केवल व्यवस्थापक पहुँच"
+        }
+      }
+    }
+  }
+}

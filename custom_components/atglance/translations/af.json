@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Stel AtGlance Dashboard op",
+        "description": "Stel die AtGlance Dashboard op en migreer opsioneel jou bestaande dashboard-konfigurasie.",
+        "data": {
+          "sidebar_title": "Sidebar Titel",
+          "sidebar_icon": "Sybalkikoon",
+          "require_admin": "Slegs Admin Toegang",
+          "migrate_lovelace": "Migreer bestaande kontroleskermkonfigurasie"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "AtGlance is reeds opgestel."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "AtGlance Dashboard Opsies",
+        "description": "Verstel sybalksigbaarheid en voorkoms vir AtGlance Dashboard.",
+        "data": {
+          "sidebar_title": "Sidebar Titel",
+          "sidebar_icon": "Sybalkikoon",
+          "require_admin": "Slegs Admin Toegang"
+        }
+      }
+    }
+  }
+}

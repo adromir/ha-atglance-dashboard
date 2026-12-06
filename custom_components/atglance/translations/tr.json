@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "AtGlance Kontrol Panelini Ayarlama",
+        "description": "AtGlance Kontrol Panelini yapılandırın ve isteğe bağlı olarak mevcut kontrol paneli yapılandırmanızı taşıyın.",
+        "data": {
+          "sidebar_title": "Kenar Çubuğu Başlığı",
+          "sidebar_icon": "Kenar Çubuğu Simgesi",
+          "require_admin": "Yalnızca Yönetici Erişimi",
+          "migrate_lovelace": "Mevcut kontrol paneli yapılandırmasını taşıyın"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "AtGlance zaten yapılandırılmıştır."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "İlk Bakışta Kontrol Paneli Seçenekleri",
+        "description": "AtGlance Dashboard için kenar çubuğu görünürlüğünü ve görünümünü ayarlayın.",
+        "data": {
+          "sidebar_title": "Kenar Çubuğu Başlığı",
+          "sidebar_icon": "Kenar Çubuğu Simgesi",
+          "require_admin": "Yalnızca Yönetici Erişimi"
+        }
+      }
+    }
+  }
+}

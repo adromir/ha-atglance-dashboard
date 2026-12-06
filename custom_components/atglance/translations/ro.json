@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Configurați tabloul de bord AtGlance",
+        "description": "Configurați tabloul de bord AtGlance și, opțional, migrați configurația existentă a tabloului de bord.",
+        "data": {
+          "sidebar_title": "Titlul barei laterale",
+          "sidebar_icon": "Pictograma bară laterală",
+          "require_admin": "Numai acces de administrator",
+          "migrate_lovelace": "Migrați configurația existentă a tabloului de bord"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "AtGlance este deja configurat."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opțiuni pentru tabloul de bord AtGlance",
+        "description": "Reglați vizibilitatea și aspectul barei laterale pentru AtGlance Dashboard.",
+        "data": {
+          "sidebar_title": "Titlul barei laterale",
+          "sidebar_icon": "Pictograma bară laterală",
+          "require_admin": "Numai acces de administrator"
+        }
+      }
+    }
+  }
+}

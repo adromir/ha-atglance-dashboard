@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Ariichten AtGlance Dashboard",
+        "description": "Konfiguréiert den AtGlance Dashboard a migréiert optional Är existent Dashboard Konfiguratioun.",
+        "data": {
+          "sidebar_title": "Sidebar Titel",
+          "sidebar_icon": "Sidebar Ikon",
+          "require_admin": "Admin Zougang Nëmmen",
+          "migrate_lovelace": "Migréieren existent Dashboard Konfiguratioun"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "AtGlance ass scho konfiguréiert."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "AtGlance Dashboard Optiounen",
+        "description": "Ajustéiert d'Säitbar Visibilitéit an d'Erscheinung fir AtGlance Dashboard.",
+        "data": {
+          "sidebar_title": "Sidebar Titel",
+          "sidebar_icon": "Sidebar Ikon",
+          "require_admin": "Admin Zougang Nëmmen"
+        }
+      }
+    }
+  }
+}

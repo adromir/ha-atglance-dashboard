@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Nastaviť AtGlance Dashboard",
+        "description": "Nakonfigurujte AtGlance Dashboard a voliteľne migrujte svoju existujúcu konfiguráciu dashboardu.",
+        "data": {
+          "sidebar_title": "Názov bočného panela",
+          "sidebar_icon": "Ikona bočného panela",
+          "require_admin": "Iba správcovský prístup",
+          "migrate_lovelace": "Migrujte existujúcu konfiguráciu dashboardu"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "AtGlance je už nakonfigurovaný."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Možnosti palubného panela AtGlance",
+        "description": "Upravte viditeľnosť a vzhľad bočného panela pre AtGlance Dashboard.",
+        "data": {
+          "sidebar_title": "Názov bočného panela",
+          "sidebar_icon": "Ikona bočného panela",
+          "require_admin": "Iba správcovský prístup"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "AtGlance ڈیش بورڈ سیٹ اپ کریں۔",
+        "description": "AtGlance ڈیش بورڈ کو کنفیگر کریں اور اختیاری طور پر اپنی موجودہ ڈیش بورڈ کنفیگریشن کو منتقل کریں۔",
+        "data": {
+          "sidebar_title": "سائڈبار ٹائٹل",
+          "sidebar_icon": "سائڈبار آئیکن",
+          "require_admin": "صرف ایڈمن تک رسائی",
+          "migrate_lovelace": "موجودہ ڈیش بورڈ کنفیگریشن کو منتقل کریں۔"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "AtGlance پہلے سے ترتیب شدہ ہے۔"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "AtGlance ڈیش بورڈ کے اختیارات",
+        "description": "AtGlance ڈیش بورڈ کے لیے سائڈبار کی مرئیت اور ظاہری شکل کو ایڈجسٹ کریں۔",
+        "data": {
+          "sidebar_title": "سائڈبار ٹائٹل",
+          "sidebar_icon": "سائڈبار آئیکن",
+          "require_admin": "صرف ایڈمن تک رسائی"
+        }
+      }
+    }
+  }
+}

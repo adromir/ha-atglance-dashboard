@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "設定 AtGlance 儀表板",
+        "description": "配置 AtGlance 儀表板並可選擇遷移現有儀表板配置。",
+        "data": {
+          "sidebar_title": "側邊欄標題",
+          "sidebar_icon": "側邊欄圖標",
+          "require_admin": "僅限管理員訪問",
+          "migrate_lovelace": "遷移現有儀表板配置"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "AtGlance 已配置。"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "AtGlance 儀表板選項",
+        "description": "調整 AtGlance 儀表板的側邊欄可見度和外觀。",
+        "data": {
+          "sidebar_title": "側邊欄標題",
+          "sidebar_icon": "側邊欄圖標",
+          "require_admin": "僅限管理員訪問"
+        }
+      }
+    }
+  }
+}

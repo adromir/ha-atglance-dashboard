@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Socraigh Painéal AtGlance",
+        "description": "Cumraigh an Painéal AtGlance agus aistrigh do chumraíocht reatha deais go roghnach.",
+        "data": {
+          "sidebar_title": "Teideal an Bharra Taoibh",
+          "sidebar_icon": "Deilbhín an Bharra Taoibh",
+          "require_admin": "Rochtain Riaracháin Amháin",
+          "migrate_lovelace": "Aistrigh cumraíocht an deais atá ann cheana féin"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Tá AtGlance cumraithe cheana féin."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Roghanna Painéal AtGlance",
+        "description": "Coigeartaigh infheictheacht agus cuma an bharra taoibh don Phainéal AtGlance.",
+        "data": {
+          "sidebar_title": "Teideal an Bharra Taoibh",
+          "sidebar_icon": "Deilbhín an Bharra Taoibh",
+          "require_admin": "Rochtain Riaracháin Amháin"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Nastavte AtGlance Dashboard",
+        "description": "Nakonfigurujte AtGlance Dashboard a volitelně migrujte stávající konfiguraci dashboardu.",
+        "data": {
+          "sidebar_title": "Název postranního panelu",
+          "sidebar_icon": "Ikona postranního panelu",
+          "require_admin": "Pouze administrátorský přístup",
+          "migrate_lovelace": "Migrujte stávající konfiguraci řídicího panelu"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "AtGlance je již nakonfigurován."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Možnosti palubního panelu AtGlance",
+        "description": "Upravte viditelnost a vzhled postranního panelu pro AtGlance Dashboard.",
+        "data": {
+          "sidebar_title": "Název postranního panelu",
+          "sidebar_icon": "Ikona postranního panelu",
+          "require_admin": "Pouze administrátorský přístup"
+        }
+      }
+    }
+  }
+}

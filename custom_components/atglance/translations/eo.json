@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Agordu AtGlance Dashboard",
+        "description": "Agordu la AtGlance Instrumentpanelon kaj laŭvole migru vian ekzistantan panelan agordon.",
+        "data": {
+          "sidebar_title": "Flankmenuo Titolo",
+          "sidebar_icon": "Flankmenuo Ikono",
+          "require_admin": "Nur Administra Aliro",
+          "migrate_lovelace": "Migri ekzistantan panelan agordon"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "AtGlance jam estas agordita."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opcioj de AtGlance Panelo",
+        "description": "Alĝustigu flankan videblecon kaj aspekton por AtGlance Dashboard.",
+        "data": {
+          "sidebar_title": "Flankmenuo Titolo",
+          "sidebar_icon": "Flankmenuo Ikono",
+          "require_admin": "Nur Administra Aliro"
+        }
+      }
+    }
+  }
+}

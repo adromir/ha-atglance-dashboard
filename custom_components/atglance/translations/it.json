@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Configura la dashboard AtGlance",
+        "description": "Configura la dashboard AtGlance e facoltativamente esegui la migrazione della configurazione della dashboard esistente.",
+        "data": {
+          "sidebar_title": "Titolo della barra laterale",
+          "sidebar_icon": "Icona della barra laterale",
+          "require_admin": "Solo accesso amministratore",
+          "migrate_lovelace": "Migrare la configurazione del dashboard esistente"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "AtGlance è già configurato."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opzioni della dashboard AtGlance",
+        "description": "Regola la visibilità e l'aspetto della barra laterale per la dashboard AtGlance.",
+        "data": {
+          "sidebar_title": "Titolo della barra laterale",
+          "sidebar_icon": "Icona della barra laterale",
+          "require_admin": "Solo accesso amministratore"
+        }
+      }
+    }
+  }
+}

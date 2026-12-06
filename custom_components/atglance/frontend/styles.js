@@ -1227,6 +1227,11 @@ export const ATGLANCE_STYLES = `
           transform: scale(1.12);
           background: rgba(255, 255, 255, 0.25);
         }
+        .action-circle.action-light:not(.active-amber) .vg-icon {
+          color: var(--text-secondary) !important;
+          stroke: var(--text-secondary) !important;
+          filter: none !important;
+        }
         .action-circle.active-amber {
           background: #f59e0b;
           color: #fff;
@@ -2819,8 +2824,19 @@ export const ATGLANCE_STYLES = `
     cursor: pointer;
     flex-shrink: 0;
   }
+  .vg-sidebar-toggle-btn svg {
+    stroke: currentColor;
+  }
   .vg-sidebar-toggle-btn.visible {
     display: inline-flex;
+  }
+  @media (max-width: 870px) {
+    .dashboard-root {
+      padding: calc(18px + env(safe-area-inset-top, 0px)) 14px 88px 14px !important;
+    }
+    .vg-sidebar-toggle-btn {
+      display: inline-flex;
+    }
   }
 `;
 

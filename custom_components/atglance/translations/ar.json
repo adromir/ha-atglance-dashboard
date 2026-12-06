@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "قم بإعداد لوحة تحكم AtGlance",
+        "description": "قم بتكوين لوحة معلومات AtGlance وقم بشكل اختياري بترحيل تكوين لوحة المعلومات الحالية.",
+        "data": {
+          "sidebar_title": "عنوان الشريط الجانبي",
+          "sidebar_icon": "أيقونة الشريط الجانبي",
+          "require_admin": "وصول المشرف فقط",
+          "migrate_lovelace": "ترحيل تكوين لوحة المعلومات الحالية"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "تم تكوين AtGlance بالفعل."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "خيارات لوحة تحكم AtGlance",
+        "description": "اضبط رؤية الشريط الجانبي ومظهره للوحة تحكم AtGlance.",
+        "data": {
+          "sidebar_title": "عنوان الشريط الجانبي",
+          "sidebar_icon": "أيقونة الشريط الجانبي",
+          "require_admin": "وصول المشرف فقط"
+        }
+      }
+    }
+  }
+}

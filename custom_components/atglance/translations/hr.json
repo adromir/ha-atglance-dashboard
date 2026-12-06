@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Postavite AtGlance nadzornu ploču",
+        "description": "Konfigurirajte AtGlance nadzornu ploču i opcionalno migrirajte postojeću konfiguraciju nadzorne ploče.",
+        "data": {
+          "sidebar_title": "Naslov bočne trake",
+          "sidebar_icon": "Ikona bočne trake",
+          "require_admin": "Samo administratorski pristup",
+          "migrate_lovelace": "Migracija postojeće konfiguracije nadzorne ploče"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "AtGlance je već konfiguriran."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Mogućnosti nadzorne ploče AtGlance",
+        "description": "Prilagodite vidljivost i izgled bočne trake za AtGlance Dashboard.",
+        "data": {
+          "sidebar_title": "Naslov bočne trake",
+          "sidebar_icon": "Ikona bočne trake",
+          "require_admin": "Samo administratorski pristup"
+        }
+      }
+    }
+  }
+}

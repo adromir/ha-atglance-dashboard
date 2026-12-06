@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "AtGlance ダッシュボードのセットアップ",
+        "description": "AtGlance ダッシュボードを構成し、必要に応じて既存のダッシュボード構成を移行します。",
+        "data": {
+          "sidebar_title": "サイドバーのタイトル",
+          "sidebar_icon": "サイドバーアイコン",
+          "require_admin": "管理者アクセスのみ",
+          "migrate_lovelace": "既存のダッシュボード構成を移行する"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "AtGlance はすでに構成されています。"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "AtGlance ダッシュボードのオプション",
+        "description": "AtGlance ダッシュボードのサイドバーの表示と外観を調整します。",
+        "data": {
+          "sidebar_title": "サイドバーのタイトル",
+          "sidebar_icon": "サイドバーアイコン",
+          "require_admin": "管理者アクセスのみ"
+        }
+      }
+    }
+  }
+}

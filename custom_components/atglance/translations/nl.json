@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "AtGlance-dashboard instellen",
+        "description": "Configureer het AtGlance Dashboard en migreer optioneel uw bestaande dashboardconfiguratie.",
+        "data": {
+          "sidebar_title": "Titel zijbalk",
+          "sidebar_icon": "Zijbalkpictogram",
+          "require_admin": "Alleen beheerderstoegang",
+          "migrate_lovelace": "Migreer bestaande dashboardconfiguratie"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "AtGlance is al geconfigureerd."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "AtGlance-dashboardopties",
+        "description": "Pas de zichtbaarheid en het uiterlijk van de zijbalk aan voor AtGlance Dashboard.",
+        "data": {
+          "sidebar_title": "Titel zijbalk",
+          "sidebar_icon": "Zijbalkpictogram",
+          "require_admin": "Alleen beheerderstoegang"
+        }
+      }
+    }
+  }
+}

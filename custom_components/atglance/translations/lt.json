@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Nustatykite „AtGlance“ prietaisų skydelį",
+        "description": "Sukonfigūruokite „AtGlance“ prietaisų skydelį ir pasirinktinai perkelkite esamą prietaisų skydelio konfigūraciją.",
+        "data": {
+          "sidebar_title": "Šoninės juostos pavadinimas",
+          "sidebar_icon": "Šoninės juostos piktograma",
+          "require_admin": "Tik administratoriaus prieiga",
+          "migrate_lovelace": "Perkelti esamą prietaisų skydelio konfigūraciją"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "„AtGlance“ jau sukonfigūruotas."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "„AtGlance“ prietaisų skydelio parinktys",
+        "description": "Sureguliuokite „AtGlance“ prietaisų skydelio šoninės juostos matomumą ir išvaizdą.",
+        "data": {
+          "sidebar_title": "Šoninės juostos pavadinimas",
+          "sidebar_icon": "Šoninės juostos piktograma",
+          "require_admin": "Tik administratoriaus prieiga"
+        }
+      }
+    }
+  }
+}

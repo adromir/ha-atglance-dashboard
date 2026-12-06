@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Configura el tauler de control d'AtGlance",
+        "description": "Configura el tauler de control d'AtGlance i, opcionalment, migra la configuració del tauler de control existent.",
+        "data": {
+          "sidebar_title": "Títol de la barra lateral",
+          "sidebar_icon": "Icona de la barra lateral",
+          "require_admin": "Només accés d'administrador",
+          "migrate_lovelace": "Migra la configuració del tauler de control existent"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "AtGlance ja està configurat."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opcions del tauler d'AtGlance",
+        "description": "Ajusteu la visibilitat i l'aspecte de la barra lateral per al tauler d'AtGlance.",
+        "data": {
+          "sidebar_title": "Títol de la barra lateral",
+          "sidebar_icon": "Icona de la barra lateral",
+          "require_admin": "Només accés d'administrador"
+        }
+      }
+    }
+  }
+}

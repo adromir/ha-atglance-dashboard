@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Configurar o painel AtGlance",
+        "description": "Configure o painel AtGlance e, opcionalmente, migre a configuração do painel existente.",
+        "data": {
+          "sidebar_title": "Título da barra lateral",
+          "sidebar_icon": "Ícone da barra lateral",
+          "require_admin": "Somente acesso de administrador",
+          "migrate_lovelace": "Migrar a configuração existente do painel"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "AtGlance já está configurado."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opções do painel AtGlance",
+        "description": "Ajuste a visibilidade e a aparência da barra lateral do AtGlance Dashboard.",
+        "data": {
+          "sidebar_title": "Título da barra lateral",
+          "sidebar_icon": "Ícone da barra lateral",
+          "require_admin": "Somente acesso de administrador"
+        }
+      }
+    }
+  }
+}

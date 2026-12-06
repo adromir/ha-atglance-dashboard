@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "AtGlance ড্যাশবোর্ড সেট আপ করুন",
+        "description": "AtGlance ড্যাশবোর্ড কনফিগার করুন এবং ঐচ্ছিকভাবে আপনার বিদ্যমান ড্যাশবোর্ড কনফিগারেশন স্থানান্তর করুন।",
+        "data": {
+          "sidebar_title": "সাইডবার শিরোনাম",
+          "sidebar_icon": "সাইডবার আইকন",
+          "require_admin": "অ্যাডমিন অ্যাক্সেস শুধুমাত্র",
+          "migrate_lovelace": "বিদ্যমান ড্যাশবোর্ড কনফিগারেশন স্থানান্তর করুন"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "AtGlance ইতিমধ্যে কনফিগার করা আছে."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "AtGlance ড্যাশবোর্ড বিকল্প",
+        "description": "AtGlance ড্যাশবোর্ডের জন্য সাইডবার দৃশ্যমানতা এবং চেহারা সামঞ্জস্য করুন।",
+        "data": {
+          "sidebar_title": "সাইডবার শিরোনাম",
+          "sidebar_icon": "সাইডবার আইকন",
+          "require_admin": "অ্যাডমিন অ্যাক্সেস শুধুমাত্র"
+        }
+      }
+    }
+  }
+}

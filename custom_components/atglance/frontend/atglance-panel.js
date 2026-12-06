@@ -76,6 +76,7 @@ class AtGlancePanel extends HTMLElement {
   }
 
   set hass(hass) {
+    const oldHass = this._hass;
     this._hass = hass;
     if (!this._configLoaded && !this._configLoading && hass) {
       this._loadBackendConfig();
@@ -86,11 +87,80 @@ class AtGlancePanel extends HTMLElement {
       this._applyThemeClass();
       return;
     }
+    if (oldHass && !this._hasRelevantHassChange(oldHass, hass)) {
+      return;
+    }
     if (this._updateRaf) return;
     this._updateRaf = requestAnimationFrame(() => {
       this._updateRaf = null;
       this._updateAll();
     });
+  }
+
+  _hasRelevantHassChange(oldHass, newHass) {
+    if (!oldHass || !newHass || !oldHass.states || !newHass.states) return true;
+    if (oldHass.language !== newHass.language || oldHass.themes !== newHass.themes) return true;
+
+    const tracked = new Set();
+    const cfg = this._config || {};
+    if (cfg.weather_entity) tracked.add(cfg.weather_entity);
+    if (cfg.lock_entity) tracked.add(cfg.lock_entity);
+    if (cfg.door_entity) tracked.add(cfg.door_entity);
+    if (cfg.all_lights_entity) tracked.add(cfg.all_lights_entity);
+    if (cfg.alarm_entity) tracked.add(cfg.alarm_entity);
+    if (Array.isArray(cfg.top_bar_persons)) cfg.top_bar_persons.forEach(e => tracked.add(e));
+    if (Array.isArray(cfg.top_bar_custom_chips)) {
+      cfg.top_bar_custom_chips.forEach(c => {
+        if (c.entity_id) tracked.add(c.entity_id);
+        if (Array.isArray(c.modal_entities)) c.modal_entities.forEach(e => tracked.add(e));
+      });
+    }
+    if (cfg.top_bar_badges) {
+      Object.values(cfg.top_bar_badges).forEach(b => {
+        if (Array.isArray(b?.modal_entities)) b.modal_entities.forEach(e => tracked.add(e));
+      });
+    }
+    (cfg.rooms || []).forEach(r => {
+      [r.light_entity, r.climate_entity, r.temp_entity, r.humidity_entity, r.illuminance_entity,
+       r.presence_entity, r.window_entity, r.lock_entity, r.media_entity, r.audio_entity, r.video_entity,
+       r.tv_entity, r.switch_entity, r.target_temp_entity].forEach(e => { if (e) tracked.add(e); });
+      if (Array.isArray(r.lights)) r.lights.forEach(e => tracked.add(e));
+      if (Array.isArray(r.bento_badges)) r.bento_badges.forEach(b => { if (b?.entity_id) tracked.add(b.entity_id); });
+      if (Array.isArray(r.bento_actions)) r.bento_actions.forEach(a => {
+        if (a?.entity_id) tracked.add(a.entity_id);
+        if (Array.isArray(a?.modal_entities)) a.modal_entities.forEach(e => tracked.add(e));
+      });
+      if (Array.isArray(r.controls_categories)) r.controls_categories.forEach(c => {
+        if (Array.isArray(c?.entities)) c.entities.forEach(e => tracked.add(e));
+      });
+    });
+
+    // Include any entities currently rendered inside an open modal
+    const modalBody = this.shadowRoot?.getElementById('modalBody');
+    if (modalBody && this._activeModal) {
+      modalBody.querySelectorAll('[data-light],[data-switch],[data-lock],[data-vg-switch],[data-slider-entity],[data-person-card],[data-entity]').forEach(el => {
+        const eid = el.getAttribute('data-light') || el.getAttribute('data-switch') || el.getAttribute('data-lock') ||
+                    el.getAttribute('data-vg-switch') || el.getAttribute('data-slider-entity') ||
+                    el.getAttribute('data-person-card') || el.getAttribute('data-entity');
+        if (eid) tracked.add(eid);
+      });
+    }
+
+    for (const eid of tracked) {
+      if (oldHass.states[eid] !== newHass.states[eid]) return true;
+    }
+
+    // Also check person.*/sun.*/sensor.active_theme
+    if (oldHass.states['sun.sun'] !== newHass.states['sun.sun'] ||
+        oldHass.states['sensor.active_theme'] !== newHass.states['sensor.active_theme']) {
+      return true;
+    }
+    for (const k of Object.keys(newHass.states)) {
+      if ((k.startsWith('person.') || k.startsWith('calendar.')) && oldHass.states[k] !== newHass.states[k]) {
+        return true;
+      }
+    }
+    return false;
   }
 
   async _loadBackendConfig() {
@@ -1473,12 +1543,12 @@ class AtGlancePanel extends HTMLElement {
         this._updateWeatherModalValues();
       } else if (this._activeModal === 'alarmo') {
         this._updateAlarmoModalValues();
-      } else if (this._activeModal === 'devices_helpers' || (typeof this._activeModal === 'object' && this._activeModal?.type === 'devices_helpers')) {
+      } else if (['lighting', 'climate', 'windows', 'security', 'media', 'switches', 'custom_badge', 'custom_dock', 'custom_action', 'devices_helpers'].includes(this._activeModal) || (typeof this._activeModal === 'object' && this._activeModal?.type === 'devices_helpers')) {
         this._syncDevicesModalStates();
       } else if (this._activeModal === 'stats') {
         // preserve stats modal without re-render flicker
       } else if (this._activeModal.type === 'person') {
-        this._renderPersonModal(this._activeModal.targetEntityId);
+        this._updatePersonModalValues();
       } else if (this._activeModal.type === 'room') {
         this._updateRoomModalValues();
       }
@@ -1929,8 +1999,10 @@ class AtGlancePanel extends HTMLElement {
     // Action Circles
     // Light
     const lightBtn = card.querySelector('.action-light');
-    if (lightBtn && room.light_entity && this._hass.states[room.light_entity]) {
-      const isOn = this._hass.states[room.light_entity].state === 'on';
+    const lightEnt = lightBtn?.getAttribute('data-entity') || room.light_entity;
+    if (lightBtn && lightEnt && this._hass.states[lightEnt]) {
+      const isOn = this._hass.states[lightEnt].state === 'on';
+      lightBtn.classList.remove('active');
       lightBtn.classList.toggle('active-amber', isOn);
     }
 
@@ -2579,7 +2651,7 @@ class AtGlancePanel extends HTMLElement {
         <!-- Top Bar Navigation & Status Chips -->
         <div class="top-bar">
           <div style="display:flex;align-items:center;gap:12px;">
-            <button type="button" id="vgSidebarToggle" class="vg-sidebar-toggle-btn ${this._narrow ? 'visible' : ''}" title="Menü">${this._icon('list', { size: 18 })} </button>
+            <button type="button" id="vgSidebarToggle" class="vg-sidebar-toggle-btn ${this._narrow ? 'visible' : ''}" title="Menü">${this._icon('menu', { size: 20 })}</button>
             <div>
             <div class="date-title" id="dateTitle">...</div>
             <div class="name-day" id="subHeader">${this._t('welcome')}${(this._hass && this._hass.user && this._hass.user.name) ? ', ' + this._hass.user.name : ''} • ${this._t('smart_home_center')}</div>
@@ -2747,7 +2819,7 @@ class AtGlancePanel extends HTMLElement {
                               const isOn = s && s.state === 'on';
                               const inheritedIcon = s?.attributes?.icon;
                               const iconName = (a.icon && a.icon.trim()) ? a.icon.trim() : (inheritedIcon || 'mdi:lightbulb');
-                              out.push(`<div class="action-circle action-light ${isOn ? 'active active-amber' : ''}" title="${title || this._t('toggle_light')}" data-action="light" data-entity="${ent || ''}" data-idx="${idx}" data-act-idx="${aIdx}">${this._icon(iconName, { size: 16, cls: 'icon-light' })}</div>`);
+                              out.push(`<div class="action-circle action-light ${isOn ? 'active-amber' : ''}" title="${title || this._t('toggle_light')}" data-action="light" data-entity="${ent || ''}" data-idx="${idx}" data-act-idx="${aIdx}">${this._icon(iconName, { size: 16, cls: 'icon-light' })}</div>`);
                             }
                           } else if (a.type === 'climate') {
                             const ent = (a.entity_id && a.entity_id.trim()) ? a.entity_id.trim() : (room.climate_entity && room.climate_entity.trim());

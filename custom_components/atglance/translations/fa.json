@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "داشبورد AtGlance را تنظیم کنید",
+        "description": "داشبورد AtGlance را پیکربندی کنید و به صورت اختیاری پیکربندی داشبورد موجود خود را انتقال دهید.",
+        "data": {
+          "sidebar_title": "عنوان نوار کناری",
+          "sidebar_icon": "نماد نوار کناری",
+          "require_admin": "فقط دسترسی ادمین",
+          "migrate_lovelace": "پیکربندی داشبورد موجود را انتقال دهید"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "AtGlance قبلاً پیکربندی شده است."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "گزینه های داشبورد AtGlance",
+        "description": "قابلیت مشاهده و ظاهر نوار کناری را برای داشبورد AtGlance تنظیم کنید.",
+        "data": {
+          "sidebar_title": "عنوان نوار کناری",
+          "sidebar_icon": "نماد نوار کناری",
+          "require_admin": "فقط دسترسی ادمین"
+        }
+      }
+    }
+  }
+}
