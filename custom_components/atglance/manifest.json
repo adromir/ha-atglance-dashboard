@@ -1,7 +1,9 @@
 {
   "domain": "atglance",
   "name": "AtGlance Dashboard",
-  "codeowners": ["@adromir"],
+  "codeowners": [
+    "@adromir"
+  ],
   "config_flow": true,
   "dependencies": [
     "http",
